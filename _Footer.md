@@ -4,7 +4,7 @@
 ## Introduction
 
 The GUI Toolkit for TI NSpire aims at providing a simple but robust widget framework for creating GUI-based application very quickly.
-The Toolkit provides basic widgets for simple GUI creation, such as Buttons, Input Boxes, CheckBoxes, Sliders, Windows, ...
+The Toolkit provides **basic widgets for simple GUI creation**, such as Buttons, Input Boxes, CheckBoxes, Sliders, Windows, ...
 
 This piece of software is the work of a non-computer-science-trained guy and is done on my free time, so it may not be fully in line with best programming standard and revisions may not be as quick as expected.
 
