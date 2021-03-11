@@ -1,6 +1,4 @@
-# Examples of the GUI Toolkit in action
-
-## Very Simple "Hello World" program
+# Very Simple "Hello World" program
 
 This program aims at providing the very basics for using the Toolkit: create a simple window with a label and a button. Click the button to exit the application.
 
@@ -46,6 +44,8 @@ int main ( int argc, char** argv )
     // we exit with a success exit code
     return 0;
 }
-
-
 ```
+
+# More complex "Hello World" program with containers and automatic positioning
+
+In this example, we recreate a Hello World window, but the positioning of the widget is automated. We add 2 buttons, one for enlarging the window and one for reducing it. All widgets are repositioned and resized by the adjust method.  This program aims at providing the very basics for using the Toolkit: create a simple window with a label and a button. Click the button to exit the application.
