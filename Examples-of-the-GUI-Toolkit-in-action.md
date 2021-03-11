@@ -48,7 +48,7 @@ int main ( int argc, char** argv )
 
 # More complex "Hello World" program with containers and automatic positioning
 
-In this example, we recreate a Hello World window, but the positioning of the widget is automated. We add 2 buttons, one for enlarging the window and one for reducing it. All widgets are repositioned and resized by the adjust method. This program aims at providing the very basics for using the Toolkit: create a simple window with a label and a button. Click the button to exit the application.
+In this example, we recreate a Hello World window, but the positioning of the widget is automated. We add 2 buttons, one for enlarging the window and one for reducing it. All widgets are repositioned and resized by the adjust method. This program aims at providing some other basics of the Toolkit. Click the button 'Quit' to exit the application.
 
 ![Complex Hello World Screenshot](https://imgur.com/HeuMowh.png)  ![Complex Hello World Screenshot](https://imgur.com/u3RveUz.png)
 ![Complex Hello World Screenshot](https://imgur.com/c1uNX2V.png)  ![Complex Hello World Screenshot](https://imgur.com/3q8JhnZ.png)
