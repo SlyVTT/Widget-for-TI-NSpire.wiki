@@ -12,5 +12,3 @@ Of course any support and feedback is highly welcome. Constructive and positive 
 
 This Toolkit has been develop on my own calculator (TI NSpire CX II-T CAS with firmware 5.2.0.711 + Ndless 5.2). I do not own any other NSpire (CX, CM, ...) so my ability to test own it works on other hardware is very limited. Do not hesitate to give feedbacks on that topic.
 
-## Overall structure of the GUI Toolkit
-
