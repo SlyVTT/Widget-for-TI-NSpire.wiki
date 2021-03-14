@@ -266,7 +266,14 @@ This program demonstrate how one can ask for a rendering context from the Toolki
 
 It is a kind of PoC for using the toolkit as an interface for games. 
 
-![](https://imgur.com/fzS23WJ.png) ![](https://imgur.com/CgfF95i.png) 
+This is how it looks like with the default colors :
+
+![](https://imgur.com/fzS23WJ.png) ![](https://imgur.com/CgfF95i.png)
+
+while the following two pictures show when colors are changed in the ColorEngine::setdefaultcolorpreset() method (see below for the corresponding code). It gives a better smell of Hyrule ... :
+
+![](https://imgur.com/FxFw7W9.png) ![](https://imgur.com/kgiNoK5.png)
+
 
 ```cpp
 /*
@@ -571,5 +578,56 @@ int main ( int argc, char** argv )
     quit();
     return EXIT_SUCCESS;
 }
+```
+
+and the piece of code for theming the Toolkit. Note that theme import from file is planed for future revision of the toolkit ...
+
+```cpp
+
+void ColorEngine::setdefaultcolorpreset( )
+{
+/*
+    widget_border_enable = { 255, 0, 0, 255 }; //RED
+    widget_border_disable = { 170, 170, 170, 255 };  //BLACK
+    widget_border_cursoron = { 0, 255, 0, 255  }; //GREEN
+    widget_border_hasfocus = { 0, 0, 255, 255 }; //BLUE
+
+    widget_tickmark_enable = { 0, 0, 0, 255 }; //BLACK
+    widget_tickmark_disable = { 170, 170, 170, 255 }; //DARK GREY
+
+    widget_filling_enable = { 255, 255, 255, 255 }; //WHITE
+    widget_filling_disable = { 255, 255, 255, 255 }; //WHITE
+
+    widget_text_enable = { 0, 0, 0, 255 }; //BLACK
+    widget_text_disable = { 170, 170, 170, 255 }; //DARK GREY
+
+    window_titlebar_enable = { 0, 155, 255, 255 }; //LIGHT BLUE/CYAN
+    window_titlebar_disable = { 175, 175, 175, 255 }; //LIGHT GREY
+
+    window_titlebartext_enable = { 255, 255, 255, 255 }; //WHITE
+    window_titlebartext_disable = { 100, 100, 100, 255 }; //DARK GREY
+*/
+
+    widget_border_enable = { 255, 255, 255, 255 }; //WHITE
+    widget_border_disable = { 170, 170, 170, 255 };  //GREY
+    widget_border_cursoron = { 0, 0, 0, 255  }; //BLACK
+    widget_border_hasfocus = { 0, 0, 0, 255 }; //BLACK
+
+    widget_tickmark_enable = { 255, 255, 255, 255 }; //WHITE
+    widget_tickmark_disable = { 170, 170, 170, 255 }; //GREY
+
+    widget_filling_enable = { 50, 50, 50, 255 }; //VERY DARK GREY
+    widget_filling_disable = { 0, 0, 0, 0 }; //BLACK
+
+    widget_text_enable = { 255, 255, 255, 255 }; //WHITE
+    widget_text_disable = { 100, 100, 100, 255 }; //DARK GREY
+
+    window_titlebar_enable = { 0, 255, 55, 255 }; //LIGHT GREENISH
+    window_titlebar_disable = { 0, 100, 0, 255 }; //DARK GREEN
+
+    window_titlebartext_enable = { 255, 255, 255, 255 }; //WHITE
+    window_titlebartext_disable = { 100, 100, 100, 255 }; //DARK GREY
+}
+
 ```
 
