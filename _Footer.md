@@ -10,5 +10,5 @@ This piece of software is the work of a non-computer-science-trained guy and is 
 
 Of course any support and feedback is highly welcome. Constructive and positive remarks for improvement will be considered and integrated, of course depending on my available time and knowledge and skill limits ;-)
 
-This Toolkit has been develop on my own calculator (TI NSpire CX II-T CAS with firmware 5.2.0.711 + Ndless 5.2). I do not own any other NSpire (CX, CM, ...) so my ability to test own it works on other hardware is very limited. Do not hesitate to give feedbacks on that topic.
+This Toolkit has been develop on my own calculator (TI NSpire CX II-T CAS with firmware 5.2.0.711 + Ndless 5.2). I do not own any other NSpire (CX, CM, ...) so my ability to test how it works on other hardware is very limited. Do not hesitate to give feedbacks on that topic.
 
